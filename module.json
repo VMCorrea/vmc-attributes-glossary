@@ -1,0 +1,35 @@
+{
+  "id": "vmc-attributes-glossary",
+  "title": "VMC Attributes Glossary",
+  "description": "Pesquise atributos de Actors e copie caminhos para macros e efeitos.",
+  "version": "0.1.0",
+  "compatibility": {
+    "minimum": "14"
+  },
+  "esmodules": [
+    "scripts/main.mjs"
+  ],
+  "styles": [
+    "styles/glossary.css"
+  ],
+  "languages": [
+    {
+      "lang": "en",
+      "name": "English",
+      "path": "lang/en.json"
+    },
+    {
+      "lang": "pt-BR",
+      "name": "Português (Brasil)",
+      "path": "lang/pt-BR.json"
+    }
+  ],
+  "authors": [
+    {
+      "name": "VMCorrea"
+    }
+  ],
+  "url": "https://github.com/VMCorrea/vmc-attributes-glossary",
+  "manifest": "https://github.com/VMCorrea/vmc-attributes-glossary/releases/latest/download/module.json",
+  "download": "https://github.com/VMCorrea/vmc-attributes-glossary/releases/download/v0.1.0/vmc-attributes-glossary.zip"
+}

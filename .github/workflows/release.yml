@@ -1,0 +1,30 @@
+name: Publicar módulo
+on:
+  push:
+    branches: [main]
+    paths: [module.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node --test tests/*.test.mjs
+      - name: Empacotar e publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag="v$(jq -er .version module.json)"
+          base="https://github.com/$GITHUB_REPOSITORY/releases"
+          test "$(jq -r .manifest module.json)" = "$base/latest/download/module.json"
+          test "$(jq -r .download module.json)" = "$base/download/$tag/vmc-attributes-glossary.zip"
+          git archive --format=zip -o vmc-attributes-glossary.zip HEAD module.json scripts styles lang
+          gh release create "$tag" module.json vmc-attributes-glossary.zip --target "$GITHUB_SHA" --title "VMC Attributes Glossary $tag" --generate-notes

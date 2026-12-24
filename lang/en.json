@@ -1,0 +1,12 @@
+{
+  "VMCAG": {
+    "title": "Attribute glossary",
+    "actor": "Actor",
+    "search": "Search by name or path",
+    "none": "No Actors with Observer permission or higher.",
+    "empty": "No matching attributes.",
+    "copy": "Copy path",
+    "copied": "Path copied",
+    "error": "Could not read this Actor’s attributes."
+  }
+}

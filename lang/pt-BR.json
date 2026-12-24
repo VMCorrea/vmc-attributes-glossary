@@ -1,0 +1,12 @@
+{
+  "VMCAG": {
+    "title": "Glossário de atributos",
+    "actor": "Actor",
+    "search": "Buscar por nome ou caminho",
+    "none": "Nenhum Actor com permissão de Observador ou superior.",
+    "empty": "Nenhum atributo encontrado.",
+    "copy": "Copiar caminho",
+    "copied": "Caminho copiado",
+    "error": "Não foi possível ler os atributos deste Actor."
+  }
+}
